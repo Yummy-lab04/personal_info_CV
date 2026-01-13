@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Joseph Gabriel A. Varona</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-grey: #555;
+            --bg-light: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .cv-card {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+            background-color: #ddd; /* Placeholder color */
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            color: var(--primary-color);
+        }
+
+        .info-sub {
+            font-size: 1rem;
+            color: var(--text-grey);
+            margin-top: 5px;
+        }
+
+        /* Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        /* List Styling */
+        ul {
+            padding-left: 18px;
+            margin: 10px 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .job-item {
+            margin-bottom: 15px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .company {
+            display: block;
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--text-grey);
+        }
+
+        /* Sloth Decoration (As requested) */
+        .sloth-icon {
+            text-align: right;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+
+        @media (max-width: 650px) {
+            .header { flex-direction: column; text-align: center; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-card">
+    <div class="header">
+        <img src="https://ui-avatars.com/api/?name=Joseph+Varona&size=150&background=3498db&color=fff" alt="Joseph Gabriel" class="profile-photo">
+        <div class="header-text">
+            <h1>Joseph Gabriel A. Varona</h1>
+            <p class="info-sub">
+                19 Years Old | Brgy 74, Lower Nula Tula, Tacloban City<br>
+                <strong>BS Information Technology</strong> - 2nd Year Student
+            </p>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="sidebar">
+            <section>
+                <h2>Technical Skills</h2>
+                <ul>
+                    <li>PC Building & Assembly</li>
+                    <li>System Troubleshooting</li>
+                    <li>Hardware Diagnostics</li>
+                    <li>Laptop Repair & Maintenance</li>
+                    <li>Network Cabling (RJ45)</li>
+                    <li>OS Installation (Win/Linux)</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Soft Skills</h2>
+                <ul>
+                    <li>Team Leadership</li>
+                    <li>Customer Relations</li>
+                    <li>Resource Management</li>
+                    <li>Data Organization</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="main-content">
+            <section>
+                <h2>Education</h2>
+                <div class="job-item">
+                    <span class="job-title">Eastern Visayas State University (EVSU)</span>
+                    <p>Bachelor of Science in Information Technology<br>
+                    Current Status: 2nd Year Student</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Experience & Internships</h2>
+                <div class="job-item">
+                    <span class="job-title">Crew Trainer</span>
+                    <span class="company">Jollibee Zamora</span>
+                    <ul>
+                        <li>Assisted in training new staff members.</li>
+                        <li>Ensured quality service and operational efficiency.</li>
+                    </ul>
+                </div>
+
+                <div class="job-item">
+                    <span class="job-title">Student Assistant</span>
+                    <span class="company">EVSU Human Resources Management Office</span>
+                    <ul>
+                        <li>Handled administrative tasks and document organization.</li>
+                        <li>Assisted HR staff with data entry and filing.</li>
+                    </ul>
+                </div>
+
+                <div class="job-item">
+                    <span class="job-title">Library Intern</span>
+                    <span class="company">EVSU Library</span>
+                    <ul>
+                        <li>Managed book inventory and assisted students with resources.</li>
+                        <li>Maintained a quiet and organized learning environment.</li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
