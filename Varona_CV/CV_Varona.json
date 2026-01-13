@@ -1,0 +1,58 @@
+{
+  "personalInfo": {
+    "fullName": "Joseph Gabriel A. Varona",
+    "age": 19,
+    "address": "Brgy 74, Lower Nula Tula, Tacloban City",
+    "course": "BS Information Technology",
+    "yearLevel": "2nd Year Student",
+    "profilePhoto": "482987127_668916798889768_8571559758869691360_n.jpg"
+  },
+  "education": [
+    {
+      "school": "Eastern Visayas State University (EVSU)",
+      "degree": "Bachelor of Science in Information Technology",
+      "status": "2nd Year Student"
+    }
+  ],
+  "technicalSkills": [
+    "PC Building & Assembly",
+    "System Troubleshooting",
+    "Hardware Diagnostics",
+    "Laptop Repair & Maintenance",
+    "Network Cabling (RJ45)",
+    "OS Installation (Windows/Linux)"
+  ],
+  "softSkills": [
+    "Team Leadership",
+    "Customer Relations",
+    "Resource Management",
+    "Data Organization"
+  ],
+  "experience": [
+    {
+      "position": "Crew Trainer",
+      "company": "Jollibee Zamora",
+      "responsibilities": [
+        "Assisted in training new staff members",
+        "Ensured quality service and operational efficiency"
+      ]
+    },
+    {
+      "position": "Student Assistant",
+      "company": "EVSU Human Resources Management Office",
+      "responsibilities": [
+        "Handled administrative tasks and document organization",
+        "Assisted HR staff with data entry and filing"
+      ]
+    },
+    {
+      "position": "Library Intern",
+      "company": "EVSU Library",
+      "responsibilities": [
+        "Managed book inventory",
+        "Assisted students with library resources",
+        "Maintained a quiet and organized learning environment"
+      ]
+    }
+  ]
+}
