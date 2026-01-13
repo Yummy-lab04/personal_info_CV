@@ -1,0 +1,7 @@
+[build]
+  publish = "Varona_CV"
+
+[[redirects]]
+  from = "/"
+  to = "/CV_Varona.html"
+  status = 200
